@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Projects | Aman Sharma</title>
+  <meta name='description' content='Projects by Aman Sharma: VidyaSync, Cloud, Periodic, ModelPilot and DorkLab.'>
+  <meta property='og:title' content='Projects | Aman Sharma'>
+  <meta property='og:type' content='website'>
+  <meta property='og:url' content='https://lowlevel.tech/projects.html'>
+  <meta property='og:site_name' content='Aman Sharma'>
+  <meta property='og:image' content='https://lowlevel.tech/assets/og/og.png'>
+  <link rel='canonical' href='https://lowlevel.tech/projects.html'>
+  <link rel='preconnect' href='https://cdnjs.cloudflare.com' crossorigin>
+  <link rel='preload' as='style' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css' onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css'></noscript>
+  <link rel='icon' type='image/x-icon' href='assets/favicon/favicon.ico'>
+  <script>
+    (() => {
+      try {
+        const t = localStorage.getItem('theme');
+        const light = t === 'light' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+        if (light) document.documentElement.setAttribute('data-theme', 'light');
+      } catch {}
+    })();
+  </script>
+  <link rel='stylesheet' href='css/style.css'>
+  <link rel='stylesheet' href='css/projects.css'>
+  <meta name='kmb-ga-id' content='G-163MTRBJF3'>
+</head>
+<body class='page-projects'>
+
+<header>
+  <nav class='navbar'>
+    <a href='/' class='logo'><i class='fa-solid fa-terminal'></i> Aman<span>.</span></a>
+    <div class='menu-toggle' id='menu-toggle' aria-label='Toggle navigation' aria-controls='nav-links' aria-expanded='false'>&#9776;</div>
+    <ul class='nav-links' id='nav-links'>
+      <li><a href='index.html'>Home</a></li>
+      <li><a href='projects.html'>Projects</a></li>
+      <li><a href='journey.html'>Journey</a></li>
+      <li><a href='/blog/'>Blog</a></li>
+      <li><a href='contact.html'>Contact</a></li>
+      <li><a href='about.html'>About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class='projects-page'>
+<section class='projects' id='projects' aria-label='Projects'>
+  <div class='projects-header'>
+    <h2>Projects</h2>
+    <span class='projects-sub'>Built, shipped and running</span>
+  </div>
+  <p class='projects-intro'>Products I design, build and run myself.</p>
+  <div class='projects-grid'>
+    <article class='project-card'>
+      <div class='project-top'><h3>VidyaSync</h3><span class='project-status live'>Live</span></div>
+      <p>School ERP and live bus tracking for parents, teachers, drivers and admins.</p>
+      <ul class='project-tags'><li>Flask</li><li>PostgreSQL</li><li>MQTT</li><li>Flutter</li></ul>
+      <a class='project-link' href='/vidyasync/'>Product page &rarr;</a>
+    </article>
+    <article class='project-card'>
+      <div class='project-top'><h3>Cloud</h3><span class='project-status live'>Live</span></div>
+      <p>Private, prepaid object storage with quotas, folders and sharing.</p>
+      <ul class='project-tags'><li>Go</li><li>PostgreSQL</li><li>SvelteKit</li><li>R2</li></ul>
+      <a class='project-link' href='https://cloud.12700000.xyz/' target='_blank' rel='noopener noreferrer'>Open app &rarr;</a>
+    </article>
+    <article class='project-card'>
+      <div class='project-top'><h3>Periodic</h3><span class='project-status live'>Live</span></div>
+      <p>Shared class timetables with push reminders at the exact minute.</p>
+      <ul class='project-tags'><li>React</li><li>Node</li><li>SQLite</li><li>FCM</li></ul>
+      <a class='project-link' href='https://periodic.12700000.xyz/' target='_blank' rel='noopener noreferrer'>Open app &rarr;</a>
+    </article>
+    <article class='project-card'>
+      <div class='project-top'><h3>ModelPilot</h3><span class='project-status ext'>Extension</span></div>
+      <p>VS Code extension that routes Copilot Chat across multiple LLM providers.</p>
+      <ul class='project-tags'><li>TypeScript</li><li>VS Code API</li></ul>
+      <a class='project-link' href='https://marketplace.visualstudio.com/items?itemName=A-man-Sharma-04.modelpilot' target='_blank' rel='noopener noreferrer'>Get extension &rarr;</a>
+    </article>
+    <article class='project-card'>
+      <div class='project-top'><h3>DorkLab</h3><span class='project-status ext'>Extension</span></div>
+      <p>Offline-first browser extension with 594 curated dorks for OSINT work.</p>
+      <ul class='project-tags'><li>JavaScript</li><li>Manifest V3</li></ul>
+      <a class='project-link' href='https://dorklab.12700000.xyz/' target='_blank' rel='noopener noreferrer'>Open site &rarr;</a>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class='site-footer'>
+  <div class='footer-bottom'>
+    <p>&copy; 2026 Aman Sharma</p>
+  </div>
+</footer>
+
+<script src='js/main.js' defer></script>
+</body>
+</html>
